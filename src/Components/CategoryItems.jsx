@@ -15,9 +15,9 @@ const CategoryItems = () => {
   const { item, status, error } = useSelector(
     (state) => state.ProductcategoryName
   );
-
+//State manage for side effect
   useEffect(() => {
-    dispatch(categoryItem(category));
+    dispatch(categoryItem(category));r
   }, [category, dispatch]);
 
   let content;
